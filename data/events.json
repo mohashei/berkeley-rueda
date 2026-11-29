@@ -1,28 +1,11 @@
 {
- "generated": "2026-11-28T20:55:50.530Z",
+ "generated": "2026-11-29T21:18:32.694Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 55,
+ "count": 57,
  "events": [
-  {
-   "id": "4fe146kl9gih2v1qi91easqsvk@google.com-1795932000000",
-   "start": "2026-11-29T06:00:00.000Z",
-   "end": "2026-11-29T08:00:00.000Z",
-   "allDay": false,
-   "title": "Latin Night & Hip Hop @ Club Cali",
-   "rawTitle": "[EB: 💃🏽] Latin Night & Hip Hop @ Club Cali",
-   "region": "East Bay",
-   "price": null,
-   "location": "Club Cali, 2367 Telegraph Ave, Berkeley, CA",
-   "notes": "**Ends 2a**\n• Latin night party — salsa, bachata, merengue, cumbia & pop latino, live performance by Dos Four\n• Music by DJ Leydis (@djleydis) & DJ Adonis (@djadonisfonteno)\n• 21+ | Presented by Hasta Abajo Nights\n• Source: https://www.instagram.com/p/DgJGJLkvYEj/",
-   "url": "https://www.instagram.com/p/DgJGJLkvYEj/",
-   "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "39uuis9hbrhs32a9f4r34njhoo@google.com-1796000400000",
    "start": "2026-11-30T01:00:00.000Z",
@@ -289,17 +272,34 @@
    "start": "2026-12-12T05:30:00.000Z",
    "end": "2026-12-12T08:00:00.000Z",
    "allDay": false,
-   "title": "Timba Underground",
-   "rawTitle": "[EB: 💃🏽] Timba Underground ($10)",
+   "title": "SRF Holiday Party — Timba Underground",
+   "rawTitle": "[EB: 💃🏽] SRF Holiday Party — Timba Underground ($10)",
    "region": "East Bay",
    "price": "$10",
    "location": "East Bay Community Space, 507 55th St, Oakland, CA (EBCS, cross street Telegraph)",
-   "notes": "• Timba Underground — salsa/timba social, 2nd Fridays @ EBCS\n• Time/price per the recurring pattern (Nov 13 ran 9:30pm, $10); not stated in the posts\n• IG: https://www.instagram.com/reel/DfxegZaBHLQ/ | FB: https://facebook.com/groups/svtstudents/permalink/29180252174935768/",
-   "url": "https://www.instagram.com/reel/DfxegZaBHLQ/",
+   "notes": "• Salsa Rueda Festival Holiday Party — Timba Underground social, 2nd Fridays @ EBCS\n• Doors 7:30pm, dance class 8:30pm, social 9:30pm; DJ Walt Digz\n• Come to the house party that is not at your house!\n• IG poster: https://www.instagram.com/p/DgTMgZuyYS0/ | FB: https://facebook.com/groups/svtstudents/permalink/29346643084963342/",
+   "url": "https://www.instagram.com/p/DgTMgZuyYS0/",
    "recurring": false,
    "tags": [
     "social",
     "cuban"
+   ]
+  },
+  {
+   "id": "cld7s39u1hll29famae2hsvv7g@google.com-1797127200000",
+   "start": "2026-12-13T02:00:00.000Z",
+   "end": "2026-12-13T05:30:00.000Z",
+   "allDay": false,
+   "title": "Son Chévere at Belle Cora (Free)",
+   "rawTitle": "[SF: 💃🏽🪗] Son Chévere at Belle Cora (Free)",
+   "region": "San Francisco",
+   "price": null,
+   "location": "Belle Cora, 565 Green St, San Francisco, CA 94133",
+   "notes": "Live Cuban son by Son Chévere, featuring band member Ryan, with dinner, drinks, and dancing at Belle Cora, the North Beach Italian restaurant and wine bar.\n\n• No cover; food and drinks available for purchase\n• Google Maps: https://maps.app.goo.gl/UnBytTXtAocjyqKaA",
+   "url": "https://maps.app.goo.gl/UnBytTXtAocjyqKaA",
+   "recurring": false,
+   "tags": [
+    "social"
    ]
   },
   {
@@ -955,6 +955,42 @@
    "recurring": true,
    "tags": [
     "social"
+   ]
+  },
+  {
+   "id": "fc8kq2sno897mrdh9jj0gj9mog_R20250202T000000@google.com-1801958400000",
+   "start": "2027-02-07T00:00:00.000Z",
+   "end": "2027-02-07T07:00:00.000Z",
+   "allDay": false,
+   "title": "MAPP Bi-monthly",
+   "rawTitle": "[SF: 🥁 🎭 ✊🏽] MAPP Bi-monthly ($Donation)",
+   "region": "San Francisco",
+   "price": "$Donation",
+   "location": "Mission Neighborhood, SF",
+   "notes": "Every 2 months, 1st saturday, multiple locations in the mission. details on FB/insta socials. https://mappsf.com/events",
+   "url": "https://mappsf.com/events",
+   "recurring": true,
+   "tags": [
+    "live",
+    "cause"
+   ]
+  },
+  {
+   "id": "24k6kneucno280bqv5j15edlsv_R20250202T040000@google.com-1801972800000",
+   "start": "2027-02-07T04:00:00.000Z",
+   "end": "2027-02-07T07:00:00.000Z",
+   "allDay": false,
+   "title": "RCR Monthly Party",
+   "rawTitle": "[EB: 💃🏽🪘🎭] RCR Monthly Party ($10-20)",
+   "region": "East Bay",
+   "price": "$10-20",
+   "location": "Lake Merritt Dance Center at Veteran's Memorial Building",
+   "notes": "First Saturday of every month\n\nCheck https://www.ruedaconritmo.com/events for details",
+   "url": "https://www.ruedaconritmo.com/events",
+   "recurring": true,
+   "tags": [
+    "social",
+    "live"
    ]
   }
  ]
