@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-01T03:53:03.481Z",
+ "generated": "2026-12-02T11:49:39.509Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 54,
+ "count": 55,
  "events": [
   {
    "id": "77vdsqths9lmsb761jala1d380@google.com-1796270400000",
@@ -29,8 +29,8 @@
    "start": "2026-12-03T05:00:00.000Z",
    "end": "2026-12-03T08:00:00.000Z",
    "allDay": false,
-   "title": "El Timbon — Dani's Bday 🎂",
-   "rawTitle": "[SF: 💃🏽] El Timbon — Dani's Bday 🎂 ($10)",
+   "title": "El Timbon — Dani's & Mo's Bday 🎂",
+   "rawTitle": "[SF: 💃🏽] El Timbon — Dani's & Mo's Bday 🎂 ($10)",
    "region": "San Francisco",
    "price": "$10",
    "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
@@ -157,6 +157,23 @@
    "location": "The Green Room at the War Memorial & Performing Arts Center, 401 Van Ness Ave, San Francisco, CA 94102",
    "notes": "• CubaCaribe annual gala — farewell celebration for co-founder Jamaica Rose Itule Simmons\n• Live music by Einar Leliebre Nuñez, dance performances, DJ, silent auction, toasts, and dancing\n• Tickets: $75 early bird (before Nov 9), $125 regular — Humanitix\n\nSource: https://www.instagram.com/reel/DffF8p4B8XE/ (@salsabythelake)",
    "url": "https://www.instagram.com/reel/DffF8p4B8XE/",
+   "recurring": false,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "kfg5jkc1ml9guabca1r09038ao@google.com-1796605200000",
+   "start": "2026-12-07T01:00:00.000Z",
+   "end": "2026-12-07T06:00:00.000Z",
+   "allDay": false,
+   "title": "TUMBAO w/ DJ JuanLove",
+   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
+   "notes": "TUMBAO with DJ JuanLove\n\n• 4-5pm ($15 includes party): Salsa Rueda Class with Pablo Dinámico\n• 5-10pm ($10): TUMBAO Dance Party with DJ JuanLove — Cuban Salsa/Timba + Reparto sets\n\nhttps://www.instagram.com/reel/DgZP4ZXvmFX/\nIG: @djjuanloveoakland @tumbao_musica_cubana",
+   "url": "https://www.instagram.com/reel/DgZP4ZXvmFX/",
    "recurring": false,
    "tags": [
     "social"
