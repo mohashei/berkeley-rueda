@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-02T11:49:39.509Z",
+ "generated": "2026-12-03T15:53:40.081Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 55,
+ "count": 58,
  "events": [
   {
    "id": "77vdsqths9lmsb761jala1d380@google.com-1796270400000",
@@ -507,6 +507,23 @@
    ]
   },
   {
+   "id": "j3ov720li1q5r6njiohol20jq8@google.com-1798781400000",
+   "start": "2027-01-01T05:30:00.000Z",
+   "end": "2027-01-01T08:00:00.000Z",
+   "allDay": false,
+   "title": "New Year's Eve at Cubita",
+   "rawTitle": "[SF: 💃🏽] New Year's Eve at Cubita ($100–$125)",
+   "region": "San Francisco",
+   "price": "$100–$125",
+   "location": "Cubita, 2516 Mission St, San Francisco, CA 94110",
+   "notes": "**Ends 1a**\n• All-inclusive New Year's Eve rooftop party — all-you-can-eat Cuban bites, all-you-can-drink cocktails, bubbles, beer & wine\n• DJ Walt Digz spinning all night, dancing under the stars with a rooftop midnight countdown\n• Early bird $100 / general admission $125 — tickets via link in @cubitasf bio\nSource: https://www.instagram.com/p/DgdqLlqEWnI/ (@anejoprod)",
+   "url": "https://www.instagram.com/p/DgdqLlqEWnI/",
+   "recurring": false,
+   "tags": [
+    "social"
+   ]
+  },
+  {
    "id": "9v2g8e3qe5ja6h0apo6tnvbdv2_R20250117T060000@google.com-1798783200000",
    "start": "2027-01-01T06:00:00.000Z",
    "end": "2027-01-01T08:00:00.000Z",
@@ -685,8 +702,8 @@
    "start": "2027-01-16T04:15:00.000Z",
    "end": "2027-01-16T07:00:00.000Z",
    "allDay": false,
-   "title": "RCR Mars Bar",
-   "rawTitle": "[SF: 💃🏽] RCR Mars Bar ($5-10)",
+   "title": "RCR Mars Bar — Ryan's Birthday",
+   "rawTitle": "[SF: 💃🏽] RCR Mars Bar — Ryan's Birthday ($5-10)",
    "region": "San Francisco",
    "price": "$5-10",
    "location": "Mars Bar & Restaurant, 798 Brannan St, San Francisco, CA 94103, USA",
@@ -763,6 +780,24 @@
    "recurring": true,
    "tags": [
     "social"
+   ]
+  },
+  {
+   "id": "4sm6oru55622e6mtg18b1ti71k@google.com-1800678600000",
+   "start": "2027-01-23T04:30:00.000Z",
+   "end": "2027-01-23T06:00:00.000Z",
+   "allDay": false,
+   "title": "Una Noche de Son Cubano: Son Chévere",
+   "rawTitle": "[SF: 💃🏽🪘] Una Noche de Son Cubano: Son Chévere ($10-20)",
+   "region": "San Francisco",
+   "price": "$10-20",
+   "location": "Mission Neighborhood Center, 362 Capp St, San Francisco, CA 94110",
+   "notes": "• Dance party with Son Chévere live (Ryan's band) after RCR Friday classes\n• Classes 6–8:15pm incl. special Son Cubano workshop 7:15–8:15pm; party 8:30pm\n• $10–20 (free with any class, cash or Venmo)\nSource: https://www.ruedaconritmo.com/events/2027/1/22/chevere",
+   "url": "https://www.ruedaconritmo.com/events/2027/1/22/chevere",
+   "recurring": false,
+   "tags": [
+    "social",
+    "live"
    ]
   },
   {
@@ -954,6 +989,23 @@
    "tags": [
     "social",
     "live"
+   ]
+  },
+  {
+   "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1802322000000",
+   "start": "2027-02-11T05:00:00.000Z",
+   "end": "2027-02-11T08:00:00.000Z",
+   "allDay": false,
+   "title": "El Timbon",
+   "rawTitle": "[SF: 💃🏽] El Timbon ($10)",
+   "region": "San Francisco",
+   "price": "$10",
+   "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
+   "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
+   "url": "https://www.instagram.com/waltdigz/",
+   "recurring": true,
+   "tags": [
+    "social"
    ]
   }
  ]
