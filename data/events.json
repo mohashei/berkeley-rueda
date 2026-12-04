@@ -1,80 +1,11 @@
 {
- "generated": "2026-12-03T15:53:40.081Z",
+ "generated": "2026-12-04T21:29:34.847Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 58,
+ "count": 56,
  "events": [
-  {
-   "id": "77vdsqths9lmsb761jala1d380@google.com-1796270400000",
-   "start": "2026-12-03T04:00:00.000Z",
-   "end": "2026-12-03T08:00:00.000Z",
-   "allDay": false,
-   "title": "Guajirón @ Blondie's Bar (Free)",
-   "rawTitle": "[SF: 💃🏽🪘] Guajirón @ Blondie's Bar (Free)",
-   "region": "San Francisco",
-   "price": null,
-   "location": "Blondie's Bar, 540 Valencia St, San Francisco, CA",
-   "notes": "**Ends 1a**\n• Guajirón plays Blondie's — first-Wednesday monthly series\n• Free: https://guajiron.com/shows/ | IG: https://www.instagram.com/guajironmusic/",
-   "url": "https://guajiron.com/shows/",
-   "recurring": false,
-   "tags": [
-    "social",
-    "live"
-   ]
-  },
-  {
-   "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1796274000000",
-   "start": "2026-12-03T05:00:00.000Z",
-   "end": "2026-12-03T08:00:00.000Z",
-   "allDay": false,
-   "title": "El Timbon — Dani's & Mo's Bday 🎂",
-   "rawTitle": "[SF: 💃🏽] El Timbon — Dani's & Mo's Bday 🎂 ($10)",
-   "region": "San Francisco",
-   "price": "$10",
-   "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
-   "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
-   "url": "https://www.instagram.com/waltdigz/",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
-  {
-   "id": "qit9eep5ubnkccgkcio3slu91s_R20250131T040000@google.com-1796356800000",
-   "start": "2026-12-04T04:00:00.000Z",
-   "end": "2026-12-04T06:00:00.000Z",
-   "allDay": false,
-   "title": "Salsa at Comal",
-   "rawTitle": "[EB: 💃🏽] Salsa at Comal ($Free)",
-   "region": "East Bay",
-   "price": "Free",
-   "location": "Comal Berkeley (2020 Shattuck Ave., Berkeley, CA 94704)",
-   "notes": "With DJ José Ruíz on Vinyl! https://www.facebook.com/MundoMuzik/\nNot Cuban/Timba per se, but you'll typically find a few Casiner@s here. \n\nSalsa/Merengue/Bachata party every Thursday in the backyard of Comal. It is outdoor with headlamps when cold.",
-   "url": "https://www.facebook.com/MundoMuzik/",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
-  {
-   "id": "9v2g8e3qe5ja6h0apo6tnvbdv2_R20250117T060000@google.com-1796364000000",
-   "start": "2026-12-04T06:00:00.000Z",
-   "end": "2026-12-04T08:00:00.000Z",
-   "allDay": false,
-   "title": "AHÍ NAMA",
-   "rawTitle": "[EB: 💃🏽] AHÍ NAMA ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "Zanzi Oakland, 19 Grand Ave, Oakland, CA 94612, USA",
-   "notes": "**Ends 1a**\n8p beginner rueda class\n9p intermediate\n10-1 social dancing\nhttps://linktr.ee/AHINAMAOakland",
-   "url": "https://linktr.ee/AHINAMAOakland",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "57prov1qb6o65vg23va453ngoo@google.com-1796444100000",
    "start": "2026-12-05T04:15:00.000Z",
@@ -1003,6 +934,40 @@
    "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
    "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
    "url": "https://www.instagram.com/waltdigz/",
+   "recurring": true,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "qit9eep5ubnkccgkcio3slu91s_R20250131T040000@google.com-1802404800000",
+   "start": "2027-02-12T04:00:00.000Z",
+   "end": "2027-02-12T06:00:00.000Z",
+   "allDay": false,
+   "title": "Salsa at Comal",
+   "rawTitle": "[EB: 💃🏽] Salsa at Comal ($Free)",
+   "region": "East Bay",
+   "price": "Free",
+   "location": "Comal Berkeley (2020 Shattuck Ave., Berkeley, CA 94704)",
+   "notes": "With DJ José Ruíz on Vinyl! https://www.facebook.com/MundoMuzik/\nNot Cuban/Timba per se, but you'll typically find a few Casiner@s here. \n\nSalsa/Merengue/Bachata party every Thursday in the backyard of Comal. It is outdoor with headlamps when cold.",
+   "url": "https://www.facebook.com/MundoMuzik/",
+   "recurring": true,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "9v2g8e3qe5ja6h0apo6tnvbdv2_R20250117T060000@google.com-1802412000000",
+   "start": "2027-02-12T06:00:00.000Z",
+   "end": "2027-02-12T08:00:00.000Z",
+   "allDay": false,
+   "title": "AHÍ NAMA",
+   "rawTitle": "[EB: 💃🏽] AHÍ NAMA ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "Zanzi Oakland, 19 Grand Ave, Oakland, CA 94612, USA",
+   "notes": "**Ends 1a**\n8p beginner rueda class\n9p intermediate\n10-1 social dancing\nhttps://linktr.ee/AHINAMAOakland",
+   "url": "https://linktr.ee/AHINAMAOakland",
    "recurring": true,
    "tags": [
     "social"
