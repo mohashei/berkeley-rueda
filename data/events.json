@@ -1,45 +1,11 @@
 {
- "generated": "2026-12-04T21:29:34.847Z",
+ "generated": "2026-12-05T21:17:31.549Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
  "count": 56,
  "events": [
-  {
-   "id": "57prov1qb6o65vg23va453ngoo@google.com-1796444100000",
-   "start": "2026-12-05T04:15:00.000Z",
-   "end": "2026-12-05T07:00:00.000Z",
-   "allDay": false,
-   "title": "RCR Mars Bar",
-   "rawTitle": "[SF: 💃🏽] RCR Mars Bar ($5-10)",
-   "region": "San Francisco",
-   "price": "$5-10",
-   "location": "Mars Bar & Restaurant, 798 Brannan St, San Francisco, CA 94103, USA",
-   "notes": "• 6:00 - 7:00pm Cuban Salsa & Rueda (Level 1, 3, 4)\n• 7:15 - 8:15pm Cuban Salsa & Rueda (Level 2, 3, 4)\n• 8:15pm-11pm Open dancing with DJ Michael — old-school Cuban music from the 70s, 80s & 90s, ALL ON VINYL (special December double Mars Bar night)\n• https://www.ruedaconritmo.com/events/2026/12/4and18/mars",
-   "url": "https://www.ruedaconritmo.com/events/2026/12/4and18/mars",
-   "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
-  {
-   "id": "66vn2e224bt8bmifbgd8iom4dc@google.com-1796446800000",
-   "start": "2026-12-05T05:00:00.000Z",
-   "end": "2026-12-05T08:00:00.000Z",
-   "allDay": false,
-   "title": "DESATA’O",
-   "rawTitle": "[EB: 💃🏽] DESATA’O ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "La Furia Chalaca, 310 Broadway, Oakland, CA 94607",
-   "notes": "**Ends 1a**\n• First-Friday DESATA’O party with Pablo Dinámico + Dimelo DJ — salsa, timba, reparto, bachata & merengue\n• “Donde hay sabor hay Ashe!” — Latin Bay Ashe\n• Source: https://www.instagram.com/latinbayashe/",
-   "url": "https://www.instagram.com/latinbayashe/",
-   "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "fc8kq2sno897mrdh9jj0gj9mog_R20250202T000000@google.com-1796515200000",
    "start": "2026-12-06T00:00:00.000Z",
@@ -194,6 +160,24 @@
    "recurring": false,
    "tags": [
     "social"
+   ]
+  },
+  {
+   "id": "rv5v67n54leq9u5nkiqq41erfo@google.com-1797206400000",
+   "start": "2026-12-14T00:00:00.000Z",
+   "end": "2026-12-14T05:00:00.000Z",
+   "allDay": false,
+   "title": "Añejo Timba Party @ Cali's Sports Bar",
+   "rawTitle": "[EB: 💃🏽] Añejo Timba Party @ Cali's Sports Bar ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "Cali's Sports Bar, 2367 Telegraph Ave, Berkeley, CA",
+   "notes": "• Two dance floors: DJ Mayky Bay Area (ground level) & DJ Walt Digz (lower level)\n• $10 cover, 4–9pm\n• Source: https://www.instagram.com/p/DginxayEmH9/ | @anejoprod",
+   "url": "https://www.instagram.com/p/DginxayEmH9/",
+   "recurring": false,
+   "tags": [
+    "social",
+    "cuban"
    ]
   },
   {
@@ -833,6 +817,24 @@
     "social",
     "live",
     "cuban"
+   ]
+  },
+  {
+   "id": "3amn2b5si2undloir467ko1bls@google.com-1801713600000",
+   "start": "2027-02-04T04:00:00.000Z",
+   "end": "2027-02-04T08:00:00.000Z",
+   "allDay": false,
+   "title": "Guajirón @ Blondie's Bar (Free)",
+   "rawTitle": "[SF: 💃🏽🪘] Guajirón @ Blondie's Bar (Free)",
+   "region": "San Francisco",
+   "price": null,
+   "location": "Blondie's Bar, 540 Valencia St, San Francisco, CA",
+   "notes": "• Guajirón plays Blondie's — first-Wednesday monthly series\n• Free: https://guajiron.com/shows/blondies-1st-wed-2027-02-03/ | IG: https://www.instagram.com/guajironmusic/",
+   "url": "https://guajiron.com/shows/blondies-1st-wed-2027-02-03/",
+   "recurring": false,
+   "tags": [
+    "social",
+    "live"
    ]
   },
   {
