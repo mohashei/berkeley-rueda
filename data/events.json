@@ -1,47 +1,11 @@
 {
- "generated": "2026-12-05T21:17:31.549Z",
+ "generated": "2026-12-06T21:17:38.961Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
  "count": 56,
  "events": [
-  {
-   "id": "fc8kq2sno897mrdh9jj0gj9mog_R20250202T000000@google.com-1796515200000",
-   "start": "2026-12-06T00:00:00.000Z",
-   "end": "2026-12-06T07:00:00.000Z",
-   "allDay": false,
-   "title": "MAPP Bi-monthly",
-   "rawTitle": "[SF: 🥁 🎭 ✊🏽] MAPP Bi-monthly ($Donation)",
-   "region": "San Francisco",
-   "price": "$Donation",
-   "location": "Mission Neighborhood, SF",
-   "notes": "Every 2 months, 1st saturday, multiple locations in the mission. details on FB/insta socials. https://mappsf.com/events",
-   "url": "https://mappsf.com/events",
-   "recurring": true,
-   "tags": [
-    "live",
-    "cause"
-   ]
-  },
-  {
-   "id": "24k6kneucno280bqv5j15edlsv_R20250202T040000@google.com-1796531400000",
-   "start": "2026-12-06T04:30:00.000Z",
-   "end": "2026-12-06T07:00:00.000Z",
-   "allDay": false,
-   "title": "RCR Holiday Party",
-   "rawTitle": "[EB: 💃🏽🪘🎭] RCR Holiday Party ($5-20)",
-   "region": "East Bay",
-   "price": "$5-20",
-   "location": "Lake Merritt Dance Center at Veteran's Memorial Building",
-   "notes": "RCR Annual Holiday Party — workshops, performances & social dancing\n\n• 5:00pm Rhythm & Listening workshop with Ryan (all levels)\n• 6:15pm Rueda Dinámica workshop with Or (Level 3+)\n• 7:30pm Beginning Salsa class + Cha-Cha-Chá workshop with Sidney\n• 8:30pm Social dancing with DJ Ritmo\n• 9:00pm Three dance performances (Ay Papá, Me Mantengo, Madre Rumba Padre Son)\n• 9:20pm Big Rueda and Salsa Suelta\n• Workshops $10-20 sliding scale (includes party admission); party only $5-10 sliding scale\n• Details: https://www.ruedaconritmo.com/events/2026/12/5/party (@ruedaconritmo)",
-   "url": "https://www.ruedaconritmo.com/events/2026/12/5/party",
-   "recurring": true,
-   "tags": [
-    "social",
-    "live"
-   ]
-  },
   {
    "id": "8if23gqm9upor3nah7d2pnlotg@google.com-1796598000000",
    "start": "2026-12-06T23:00:00.000Z",
@@ -157,6 +121,23 @@
    "location": "Belle Cora, 565 Green St, San Francisco, CA 94133",
    "notes": "Live Cuban son by Son Chévere, featuring band member Ryan, with dinner, drinks, and dancing at Belle Cora, the North Beach Italian restaurant and wine bar.\n\n• No cover; food and drinks available for purchase\n• Google Maps: https://maps.app.goo.gl/UnBytTXtAocjyqKaA",
    "url": "https://maps.app.goo.gl/UnBytTXtAocjyqKaA",
+   "recurring": false,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "3nctdiq240pukth7to1c049op0@google.com-1797134400000",
+   "start": "2026-12-13T04:00:00.000Z",
+   "end": "2026-12-13T08:00:00.000Z",
+   "allDay": false,
+   "title": "TUMBAO w/ DJ JuanLove",
+   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove",
+   "region": "East Bay",
+   "price": null,
+   "location": "Dragon Gate Oakland, 1 Franklin St, Oakland, CA",
+   "notes": "Saturday night Salsa Cubana/Timba & Reparto Dance Party — NEW VENUE debut\n\n• 7pm: Salsa Rueda Class with Pablo Dinámico\n• 8pm–Midnight: Timba/Reparto Party with DJ JuanLove\n• Dragon Gate Oakland, Jack London Square — $3/hr secure parking with validation, steps away\n• Have dinner before the party — savory Taiwanese & Chinese menu\n\nSource: https://www.instagram.com/reel/DglgZSSPxNy/ (@djjuanloveoakland / @tumbao_musica_cubana)",
+   "url": "https://www.instagram.com/reel/DglgZSSPxNy/",
    "recurring": false,
    "tags": [
     "social"
@@ -471,6 +452,23 @@
    "tags": [
     "social",
     "live"
+   ]
+  },
+  {
+   "id": "cfd9m3eje0qisd3dj1kpukmd1g@google.com-1798952400000",
+   "start": "2027-01-03T05:00:00.000Z",
+   "end": "2027-01-03T08:00:00.000Z",
+   "allDay": false,
+   "title": "DESATA’O",
+   "rawTitle": "[EB: 💃🏽] DESATA’O ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "La Furia Chalaca, 310 Broadway, Oakland, CA 94607",
+   "notes": "**Ends 1a**\n\n• DESATA’O — welcome 2027 with a blast! Salsa, Timba, Bachata, Reparto with Pablo Dinámico + Dimelo DJ (@dimelo.dj)\n• $10 entry, 9pm–1am\n• Delicious bar food & special drinks\n• Promoted by @latinbayashe 🇨🇺 @pablo_dinamico\n\nSource: https://www.instagram.com/reel/DglM3fxMBHo/ (@latinbayashe)",
+   "url": "https://www.instagram.com/reel/DglM3fxMBHo/",
+   "recurring": false,
+   "tags": [
+    "social"
    ]
   },
   {
