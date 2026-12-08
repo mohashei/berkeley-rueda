@@ -1,45 +1,11 @@
 {
- "generated": "2026-12-06T21:17:38.961Z",
+ "generated": "2026-12-08T02:59:18.214Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 56,
+ "count": 54,
  "events": [
-  {
-   "id": "8if23gqm9upor3nah7d2pnlotg@google.com-1796598000000",
-   "start": "2026-12-06T23:00:00.000Z",
-   "end": "2026-12-07T02:00:00.000Z",
-   "allDay": false,
-   "title": "Noche Caribeña Gala 2026",
-   "rawTitle": "[SF: 💃🏽] Noche Caribeña Gala 2026 ($75-$125)",
-   "region": "San Francisco",
-   "price": "$75-$125",
-   "location": "The Green Room at the War Memorial & Performing Arts Center, 401 Van Ness Ave, San Francisco, CA 94102",
-   "notes": "• CubaCaribe annual gala — farewell celebration for co-founder Jamaica Rose Itule Simmons\n• Live music by Einar Leliebre Nuñez, dance performances, DJ, silent auction, toasts, and dancing\n• Tickets: $75 early bird (before Nov 9), $125 regular — Humanitix\n\nSource: https://www.instagram.com/reel/DffF8p4B8XE/ (@salsabythelake)",
-   "url": "https://www.instagram.com/reel/DffF8p4B8XE/",
-   "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
-  {
-   "id": "kfg5jkc1ml9guabca1r09038ao@google.com-1796605200000",
-   "start": "2026-12-07T01:00:00.000Z",
-   "end": "2026-12-07T06:00:00.000Z",
-   "allDay": false,
-   "title": "TUMBAO w/ DJ JuanLove",
-   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
-   "notes": "TUMBAO with DJ JuanLove\n\n• 4-5pm ($15 includes party): Salsa Rueda Class with Pablo Dinámico\n• 5-10pm ($10): TUMBAO Dance Party with DJ JuanLove — Cuban Salsa/Timba + Reparto sets\n\nhttps://www.instagram.com/reel/DgZP4ZXvmFX/\nIG: @djjuanloveoakland @tumbao_musica_cubana",
-   "url": "https://www.instagram.com/reel/DgZP4ZXvmFX/",
-   "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1796878800000",
    "start": "2026-12-10T05:00:00.000Z",
