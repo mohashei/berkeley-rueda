@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-09T00:07:03.200Z",
+ "generated": "2026-12-10T04:10:07.608Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 54,
+ "count": 56,
  "events": [
   {
    "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1796878800000",
@@ -76,8 +76,42 @@
    ]
   },
   {
-   "id": "cld7s39u1hll29famae2hsvv7g@google.com-1797127200000",
-   "start": "2026-12-13T02:00:00.000Z",
+   "id": "8f99uud96h2ivgegiqv6ff2cvk@google.com-1797120000000",
+   "start": "2026-12-13T00:00:00.000Z",
+   "end": "2026-12-13T01:30:00.000Z",
+   "allDay": false,
+   "title": "Son Dance Class",
+   "rawTitle": "[SF: 🤓] Son Dance Class ($15-30)",
+   "region": "San Francisco",
+   "price": "$15-30",
+   "location": "Giannini Plaza, Kearny & California, San Francisco",
+   "notes": "Son Cubano dance class by Rueda con Ritmo, before the Son Chévere concert at Belle Cora.\n\n• 4:00–4:30pm Body Movement & Rhythm (Contratiempo)\n• 4:30–5:30pm Son Partnering (Beginning and Int/Adv levels)\n• Outdoors at Giannini Plaza\n• Sliding scale $15–$30 (codes 25OFF / 50OFF for 25% / 50% off); Venmo or cash preferred\n• Register: https://ruedaconritmo.com/events/2026/12/12/son\n• Live music follows 6:30–9:30pm: Son Chévere at Belle Cora, 565 Green St (free, no cover)\n• Google Maps: https://www.google.com/maps/search/?api=1&query=Giannini+Plaza+San+Francisco",
+   "url": "https://ruedaconritmo.com/events/2026/12/12/son",
+   "recurring": false,
+   "tags": [
+    "class"
+   ]
+  },
+  {
+   "id": "3rui7tmd77ba4m1pfceidglspk@google.com-1797125400000",
+   "start": "2026-12-13T01:30:00.000Z",
+   "end": "2026-12-13T03:00:00.000Z",
+   "allDay": false,
+   "title": "Babalu-Aye San Lazaro Celebration",
+   "rawTitle": "[EB: 💃🏽] Babalu-Aye San Lazaro Celebration",
+   "region": "East Bay",
+   "price": null,
+   "location": "Berkeley Finnish Hall, 1970 Chestnut St, Berkeley, CA 94702",
+   "notes": "• San Lazaro celebration with DJ WaltDigz\n• Part of DJ WaltDigz’s “this week” schedule (Dec 9–13)\n• Source: https://www.instagram.com/reel/DgscgCPpVVb/ and https://www.instagram.com/p/Dgfv-m3hGdq/",
+   "url": "https://www.instagram.com/reel/DgscgCPpVVb/",
+   "recurring": false,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "cld7s39u1hll29famae2hsvv7g@google.com-1797129000000",
+   "start": "2026-12-13T02:30:00.000Z",
    "end": "2026-12-13T05:30:00.000Z",
    "allDay": false,
    "title": "Son Chévere at Belle Cora (Free)",
@@ -85,7 +119,7 @@
    "region": "San Francisco",
    "price": null,
    "location": "Belle Cora, 565 Green St, San Francisco, CA 94133",
-   "notes": "Live Cuban son by Son Chévere, featuring band member Ryan, with dinner, drinks, and dancing at Belle Cora, the North Beach Italian restaurant and wine bar.\n\n• No cover; food and drinks available for purchase\n• Google Maps: https://maps.app.goo.gl/UnBytTXtAocjyqKaA",
+   "notes": "Live Cuban son by Son Chévere, featuring band member Ryan, with dinner, drinks, and dancing at Belle Cora, the North Beach Italian restaurant and wine bar.\n\n• No cover; food and drinks available for purchase\n• Pre-concert Son dance class 4:00–5:30pm at Giannini Plaza, Kearny & California (sliding scale $15–$30, register at ruedaconritmo.com/events)\n• Google Maps: https://maps.app.goo.gl/UnBytTXtAocjyqKaA",
    "url": "https://maps.app.goo.gl/UnBytTXtAocjyqKaA",
    "recurring": false,
    "tags": [
