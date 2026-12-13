@@ -1,29 +1,11 @@
 {
- "generated": "2026-12-12T06:34:10.430Z",
+ "generated": "2026-12-13T05:14:35.479Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 58,
+ "count": 59,
  "events": [
-  {
-   "id": "m8sk418o4rrk4ec4ltmiiukm7k@google.com-1797053400000",
-   "start": "2026-12-12T05:30:00.000Z",
-   "end": "2026-12-12T08:00:00.000Z",
-   "allDay": false,
-   "title": "SRF Holiday Party — Timba Underground",
-   "rawTitle": "[EB: 💃🏽] SRF Holiday Party — Timba Underground ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "East Bay Community Space, 507 55th St, Oakland, CA (EBCS, cross street Telegraph)",
-   "notes": "• Salsa Rueda Festival Holiday Party — Timba Underground social, 2nd Fridays @ EBCS\n• Doors 7:30pm, dance class 8:30pm, social 9:30pm; DJ Walt Digz\n• Come to the house party that is not at your house!\n• IG poster: https://www.instagram.com/p/DgTMgZuyYS0/ | FB: https://facebook.com/groups/svtstudents/permalink/29346643084963342/",
-   "url": "https://www.instagram.com/p/DgTMgZuyYS0/",
-   "recurring": false,
-   "tags": [
-    "social",
-    "cuban"
-   ]
-  },
   {
    "id": "8f99uud96h2ivgegiqv6ff2cvk@google.com-1797120000000",
    "start": "2026-12-13T00:00:00.000Z",
@@ -194,6 +176,23 @@
    "tags": [
     "social",
     "live"
+   ]
+  },
+  {
+   "id": "k0emmpm5rfh1c3aj2t1fjiqfek@google.com-1797660000000",
+   "start": "2026-12-19T06:00:00.000Z",
+   "end": "2026-12-19T08:00:00.000Z",
+   "allDay": false,
+   "title": "LA-TROPICAL — 23rd Annual White Party",
+   "rawTitle": "[SF: 💃🏽] LA-TROPICAL — 23rd Annual White Party ($10)",
+   "region": "San Francisco",
+   "price": "$10",
+   "location": "Il Pirata, 2007 16th St, San Francisco, CA",
+   "notes": "**Ends 2a**\n• 23rd Annual White Party — wear all white, 21+\n• Salsa con Timba y Reparto with resident DJs @waltdigz & @djdarkrum\n• Fri Dec 18, 10pm until late (poster gives no end time; usual LA-TROPICAL runs to 2am), cover $10\n• Source: https://www.instagram.com/reel/Dg282iOzFEM/ (@djdarkrum / @anejoprod)",
+   "url": "https://www.instagram.com/reel/Dg282iOzFEM/",
+   "recurring": false,
+   "tags": [
+    "social"
    ]
   },
   {
@@ -504,6 +503,24 @@
    "recurring": true,
    "tags": [
     "social"
+   ]
+  },
+  {
+   "id": "60uq6o7rupsclsf9ft11e0pd6k@google.com-1799472600000",
+   "start": "2027-01-09T05:30:00.000Z",
+   "end": "2027-01-09T08:00:00.000Z",
+   "allDay": false,
+   "title": "Timba Underground",
+   "rawTitle": "[EB: 💃🏽] Timba Underground ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "East Bay Community Space, 507 55th St, Oakland, CA",
+   "notes": "• Next Timba Underground — announced for Fri Jan 8 (details TBC; times/price from the usual 2nd-Friday pattern)\n• Doors 7:30pm, Casino/Timba partnering class 8:30pm, social 9:30pm–midnight\n• Timba, Salsa y Reparto with DJ Walt Digz (@waltdigz)\n• Source: https://www.instagram.com/reel/Dg3K47uzpEL/ (@salsanick) + https://www.facebook.com/groups/svtstudents/permalink/29511181125176203/",
+   "url": "https://www.instagram.com/reel/Dg3K47uzpEL/",
+   "recurring": false,
+   "tags": [
+    "social",
+    "cuban"
    ]
   },
   {
