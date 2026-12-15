@@ -1,29 +1,11 @@
 {
- "generated": "2026-12-14T04:25:03.627Z",
+ "generated": "2026-12-15T10:50:04.093Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 56,
+ "count": 55,
  "events": [
-  {
-   "id": "rv5v67n54leq9u5nkiqq41erfo@google.com-1797206400000",
-   "start": "2026-12-14T00:00:00.000Z",
-   "end": "2026-12-14T05:00:00.000Z",
-   "allDay": false,
-   "title": "Añejo Timba Party @ Cali's Sports Bar",
-   "rawTitle": "[EB: 💃🏽] Añejo Timba Party @ Cali's Sports Bar ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "Cali's Sports Bar, 2367 Telegraph Ave, Berkeley, CA",
-   "notes": "• Two dance floors: DJ Mayky Bay Area (ground level) & DJ Walt Digz (lower level)\n• $10 cover, 4–9pm\n• Source: https://www.instagram.com/p/DginxayEmH9/ | @anejoprod",
-   "url": "https://www.instagram.com/p/DginxayEmH9/",
-   "recurring": false,
-   "tags": [
-    "social",
-    "cuban"
-   ]
-  },
   {
    "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1797483600000",
    "start": "2026-12-17T05:00:00.000Z",
