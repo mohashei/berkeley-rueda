@@ -1,28 +1,11 @@
 {
- "generated": "2026-12-16T21:45:18.860Z",
+ "generated": "2026-12-17T18:27:04.908Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 55,
+ "count": 53,
  "events": [
-  {
-   "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1797483600000",
-   "start": "2026-12-17T05:00:00.000Z",
-   "end": "2026-12-17T08:00:00.000Z",
-   "allDay": false,
-   "title": "El Timbon",
-   "rawTitle": "[SF: 💃🏽] El Timbon ($10)",
-   "region": "San Francisco",
-   "price": "$10",
-   "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
-   "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
-   "url": "https://www.instagram.com/waltdigz/",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "qit9eep5ubnkccgkcio3slu91s_R20250131T040000@google.com-1797566400000",
    "start": "2026-12-18T04:00:00.000Z",
@@ -161,23 +144,6 @@
    ]
   },
   {
-   "id": "9v2g8e3qe5ja6h0apo6tnvbdv2_R20250117T060000@google.com-1798178400000",
-   "start": "2026-12-25T06:00:00.000Z",
-   "end": "2026-12-25T08:00:00.000Z",
-   "allDay": false,
-   "title": "AHÍ NAMA",
-   "rawTitle": "[EB: 💃🏽] AHÍ NAMA ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "Zanzi Oakland, 19 Grand Ave, Oakland, CA 94612, USA",
-   "notes": "**Ends 1a**\n8p beginner rueda class\n9p intermediate\n10-1 social dancing\nhttps://linktr.ee/AHINAMAOakland",
-   "url": "https://linktr.ee/AHINAMAOakland",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
-  {
    "id": "5u425p3huisrbepni6d1k1tscj@google.com-1798264800000",
    "start": "2026-12-26T06:00:00.000Z",
    "end": "2026-12-26T08:00:00.000Z",
@@ -294,23 +260,6 @@
    "notes": "**Ends 1a**\n• All-inclusive New Year's Eve rooftop party — all-you-can-eat Cuban bites, all-you-can-drink cocktails, bubbles, beer & wine\n• DJ Walt Digz spinning all night, dancing under the stars with a rooftop midnight countdown\n• Early bird $100 / general admission $125 — tickets via link in @cubitasf bio\nSource: https://www.instagram.com/p/DgdqLlqEWnI/ (@anejoprod)",
    "url": "https://www.instagram.com/p/DgdqLlqEWnI/",
    "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
-  {
-   "id": "9v2g8e3qe5ja6h0apo6tnvbdv2_R20250117T060000@google.com-1798783200000",
-   "start": "2027-01-01T06:00:00.000Z",
-   "end": "2027-01-01T08:00:00.000Z",
-   "allDay": false,
-   "title": "AHÍ NAMA",
-   "rawTitle": "[EB: 💃🏽] AHÍ NAMA ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "Zanzi Oakland, 19 Grand Ave, Oakland, CA 94612, USA",
-   "notes": "**Ends 1a**\n8p beginner rueda class\n9p intermediate\n10-1 social dancing\nhttps://linktr.ee/AHINAMAOakland",
-   "url": "https://linktr.ee/AHINAMAOakland",
-   "recurring": true,
    "tags": [
     "social"
    ]
@@ -950,6 +899,23 @@
    "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
    "notes": "TUMBAO with DJ JuanLove (https://www.instagram.com/djjuanloveoakland/)\n\n4-5pm ($15 includes party)\nSalsa Rueda Class with Pablo Dinámico\n\n5-10pm ($10)\nTUMBAO Dance Party with DJ JuanLove",
    "url": "https://www.instagram.com/djjuanloveoakland/",
+   "recurring": true,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1803531600000",
+   "start": "2027-02-25T05:00:00.000Z",
+   "end": "2027-02-25T08:00:00.000Z",
+   "allDay": false,
+   "title": "El Timbon",
+   "rawTitle": "[SF: 💃🏽] El Timbon ($10)",
+   "region": "San Francisco",
+   "price": "$10",
+   "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
+   "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
+   "url": "https://www.instagram.com/waltdigz/",
    "recurring": true,
    "tags": [
     "social"
