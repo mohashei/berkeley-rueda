@@ -1,46 +1,11 @@
 {
- "generated": "2026-12-19T17:38:38.190Z",
+ "generated": "2026-12-20T17:47:12.736Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 53,
+ "count": 52,
  "events": [
-  {
-   "id": "vfvvvqdh2ui2fb2rklegmib0v0@google.com-1797656400000",
-   "start": "2026-12-19T05:00:00.000Z",
-   "end": "2026-12-19T07:50:00.000Z",
-   "allDay": false,
-   "title": "BAILA! Dance Party ft. Los Jefes",
-   "rawTitle": "[EB: 💃🏽🪘] BAILA! Dance Party ft. Los Jefes ($15-30)",
-   "region": "East Bay",
-   "price": "$15-30",
-   "location": "La Peña Cultural Center, 3105 Shattuck Ave, Berkeley, CA 94705",
-   "notes": "**Ends 1a**\nMonthly Latine community dance party — every 3rd Friday at La Peña, centering consent and inclusivity.\n\n• 8pm gender-inclusive salsa & bachata class (doors 7:30pm)\n• 10pm live salsa band: Los Jefes\n• Two dance floors with DJs José Ruíz & DJ Ron\n• Baile until 1am\n\nTickets $15–30 (Super Early Bird $15, Early Bird $20, presale $25 until midnight night before, $30 at door): https://www.eventbrite.com/e/baila-community-dance-party-ft-los-jefes-tickets-2005181171863",
-   "url": "https://www.eventbrite.com/e/baila-community-dance-party-ft-los-jefes-tickets-2005181171863",
-   "recurring": false,
-   "tags": [
-    "social",
-    "live"
-   ]
-  },
-  {
-   "id": "k0emmpm5rfh1c3aj2t1fjiqfek@google.com-1797660000000",
-   "start": "2026-12-19T06:00:00.000Z",
-   "end": "2026-12-19T08:00:00.000Z",
-   "allDay": false,
-   "title": "LA-TROPICAL — 23rd Annual White Party",
-   "rawTitle": "[SF: 💃🏽] LA-TROPICAL — 23rd Annual White Party ($10)",
-   "region": "San Francisco",
-   "price": "$10",
-   "location": "Il Pirata, 2007 16th St, San Francisco, CA",
-   "notes": "**Ends 2a**\n• 23rd Annual White Party — wear all white, 21+\n• Salsa con Timba y Reparto with resident DJs @waltdigz & @djdarkrum\n• Fri Dec 18, 10pm until late (poster gives no end time; usual LA-TROPICAL runs to 2am), cover $10\n• Source: https://www.instagram.com/reel/Dg282iOzFEM/ (@djdarkrum / @anejoprod)",
-   "url": "https://www.instagram.com/reel/Dg282iOzFEM/",
-   "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "7adecsfn68r8najqdovgq2cjlh_R20261019T000000@google.com-1797814800000",
    "start": "2026-12-21T01:00:00.000Z",
@@ -919,6 +884,24 @@
    "recurring": true,
    "tags": [
     "social"
+   ]
+  },
+  {
+   "id": "r2udj6kc0sqh1ak7urtt8icvtk@google.com-1803787200000",
+   "start": "2027-02-28T04:00:00.000Z",
+   "end": "2027-02-28T06:30:00.000Z",
+   "allDay": false,
+   "title": "Salsa Dance with Guajirón @ Sausalito Seahorse",
+   "rawTitle": "[Marin: 💃🏽🪘] Salsa Dance with Guajirón @ Sausalito Seahorse ($20)",
+   "region": "Marin",
+   "price": "$20",
+   "location": "Sausalito Seahorse, 305 Harbor Dr, Sausalito, CA 94965",
+   "notes": "• Sunday Salsa with Guajirón — Cuban salsa, guaracha and son all night long\n• 10-piece orchestra; Italian food at the Seahorse\n• Cover $20\nSource: https://guajiron.com/shows/sunday-salsa-sausalito-seahorse-w-guajiron-band-2027-02-27/",
+   "url": "https://guajiron.com/shows/sunday-salsa-sausalito-seahorse-w-guajiron-band-2027-02-27/",
+   "recurring": false,
+   "tags": [
+    "social",
+    "live"
    ]
   }
  ]
