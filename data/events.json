@@ -1,28 +1,11 @@
 {
- "generated": "2026-12-20T17:47:12.736Z",
+ "generated": "2026-12-21T21:41:26.461Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
  "count": 52,
  "events": [
-  {
-   "id": "7adecsfn68r8najqdovgq2cjlh_R20261019T000000@google.com-1797814800000",
-   "start": "2026-12-21T01:00:00.000Z",
-   "end": "2026-12-21T06:00:00.000Z",
-   "allDay": false,
-   "title": "TUMBAO w/ DJ JuanLove",
-   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
-   "notes": "TUMBAO with DJ JuanLove (https://www.instagram.com/djjuanloveoakland/)\n\n4-5pm ($15 includes party)\nSalsa Rueda Class with Pablo Dinámico\n\n5-10pm ($10)\nTUMBAO Dance Party with DJ JuanLove",
-   "url": "https://www.instagram.com/djjuanloveoakland/",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1798088400000",
    "start": "2026-12-24T05:00:00.000Z",
@@ -176,24 +159,6 @@
    "recurring": false,
    "tags": [
     "social"
-   ]
-  },
-  {
-   "id": "24k6kneucno280bqv5j15edlsv_R20250202T040000@google.com-1798948800000",
-   "start": "2027-01-03T04:00:00.000Z",
-   "end": "2027-01-03T07:00:00.000Z",
-   "allDay": false,
-   "title": "RCR Monthly Party",
-   "rawTitle": "[EB: 💃🏽🪘🎭] RCR Monthly Party ($10-20)",
-   "region": "East Bay",
-   "price": "$10-20",
-   "location": "Lake Merritt Dance Center at Veteran's Memorial Building",
-   "notes": "First Saturday of every month\n\nCheck https://www.ruedaconritmo.com/events for details",
-   "url": "https://www.ruedaconritmo.com/events",
-   "recurring": true,
-   "tags": [
-    "social",
-    "live"
    ]
   },
   {
@@ -902,6 +867,42 @@
    "tags": [
     "social",
     "live"
+   ]
+  },
+  {
+   "id": "39uuis9hbrhs32a9f4r34njhoo@google.com-1803862800000",
+   "start": "2027-03-01T01:00:00.000Z",
+   "end": "2027-03-01T06:00:00.000Z",
+   "allDay": false,
+   "title": "TUMBAO w/ DJ JuanLove",
+   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
+   "notes": "TUMBAO with DJ JuanLove\n\n4-5pm ($15 includes party)\nSalsa Rueda Class with Pablo Dinámico\n\n5-10pm ($10)\nTUMBAO Dance Party with DJ JuanLove",
+   "url": null,
+   "recurring": true,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "00oa8idb68k5uskattm5aehnos@google.com-1803871800000",
+   "start": "2027-03-01T03:30:00.000Z",
+   "end": "2027-03-01T06:30:00.000Z",
+   "allDay": false,
+   "title": "Guajirón Cuban Jam @ Boom Boom Room (Free)",
+   "rawTitle": "[SF: 💃🏽🪘] Guajirón Cuban Jam @ Boom Boom Room (Free)",
+   "region": "San Francisco",
+   "price": null,
+   "location": "Boom Boom Room, 1601 Fillmore St, San Francisco, CA",
+   "notes": "• \"Come dance salsa with Guajirón\" — live Cuban jam\n• Free, RSVP: https://guajiron.com/shows/boom-boom-room-cuban-jam-2027-02-28/ | IG: https://www.instagram.com/guajironmusic/",
+   "url": "https://guajiron.com/shows/boom-boom-room-cuban-jam-2027-02-28/",
+   "recurring": false,
+   "tags": [
+    "social",
+    "live",
+    "cuban"
    ]
   }
  ]
