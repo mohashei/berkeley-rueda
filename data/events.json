@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-22T19:55:25.356Z",
+ "generated": "2026-12-23T19:36:37.050Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 51,
+ "count": 52,
  "events": [
   {
    "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1798088400000",
@@ -38,6 +38,24 @@
    "recurring": true,
    "tags": [
     "social"
+   ]
+  },
+  {
+   "id": "it3ci1t3c4cui1m4bblocbh1gc@google.com-1798423200000",
+   "start": "2026-12-28T02:00:00.000Z",
+   "end": "2026-12-28T07:00:00.000Z",
+   "allDay": false,
+   "title": "Cali's Pachanguero Salsa Sunday 2026 Sendoff",
+   "rawTitle": "[EB: 💃🏽🪘] Cali's Pachanguero Salsa Sunday 2026 Sendoff",
+   "region": "East Bay",
+   "price": null,
+   "location": "Club Cali, 2367 Telegraph Ave, Berkeley, CA",
+   "notes": "• 2026 sendoff edition of Pachanguero Salsa Sunday\n• Live: Alberto y su Grupo La Diferencia\n• DJs Mayky, Rich Era & Walt Digz — Rich Era birthday bash\n• Source: https://www.instagram.com/reel/DhRQ-w-SXLm/",
+   "url": "https://www.instagram.com/reel/DhRQ-w-SXLm/",
+   "recurring": false,
+   "tags": [
+    "social",
+    "live"
    ]
   },
   {
