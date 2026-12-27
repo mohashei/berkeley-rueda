@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-26T18:06:05.215Z",
+ "generated": "2026-12-27T18:29:11.576Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 56,
+ "count": 58,
  "events": [
   {
    "id": "39uuis9hbrhs32a9f4r34njhoo@google.com-1798419600000",
@@ -471,6 +471,23 @@
    "notes": "**Ends 1a**\n8p beginner rueda class\n9p intermediate\n10-1 social dancing\nhttps://linktr.ee/AHINAMAOakland",
    "url": "https://linktr.ee/AHINAMAOakland",
    "recurring": true,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "h5sfaq8o0np6ng6ds2gmap3i84@google.com-1801282500000",
+   "start": "2027-01-30T04:15:00.000Z",
+   "end": "2027-01-30T06:00:00.000Z",
+   "allDay": false,
+   "title": "RCR Vinyl Night: NG La Banda w/ DJ Michael",
+   "rawTitle": "[SF: 💃🏽] RCR Vinyl Night: NG La Banda w/ DJ Michael",
+   "region": "San Francisco",
+   "price": null,
+   "location": "Mission Neighborhood Center, 362 Capp St, San Francisco, CA",
+   "notes": "• Rueda Con Ritmo vinyl night — NG La Banda theme\n• DJ Michael on vinyl\n• Classes before the social (RCR Friday pattern)\n• Source: https://www.instagram.com/p/DhYVDFKBEPc/ · https://www.ruedaconritmo.com/schedule",
+   "url": "https://www.instagram.com/p/DhYVDFKBEPc/",
+   "recurring": false,
    "tags": [
     "social"
    ]
@@ -976,6 +993,24 @@
    "recurring": true,
    "tags": [
     "social"
+   ]
+  },
+  {
+   "id": "24k6kneucno280bqv5j15edlsv_R20250202T040000@google.com-1804392000000",
+   "start": "2027-03-07T04:00:00.000Z",
+   "end": "2027-03-07T07:00:00.000Z",
+   "allDay": false,
+   "title": "RCR Monthly Party",
+   "rawTitle": "[EB: 💃🏽🪘🎭] RCR Monthly Party ($10-20)",
+   "region": "East Bay",
+   "price": "$10-20",
+   "location": "Lake Merritt Dance Center at Veteran's Memorial Building",
+   "notes": "First Saturday of every month\n\nCheck https://www.ruedaconritmo.com/events for details",
+   "url": "https://www.ruedaconritmo.com/events",
+   "recurring": true,
+   "tags": [
+    "social",
+    "live"
    ]
   }
  ]
