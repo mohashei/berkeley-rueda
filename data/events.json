@@ -1,65 +1,11 @@
 {
- "generated": "2026-12-27T18:29:11.576Z",
+ "generated": "2026-12-28T23:23:14.561Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 58,
+ "count": 57,
  "events": [
-  {
-   "id": "39uuis9hbrhs32a9f4r34njhoo@google.com-1798419600000",
-   "start": "2026-12-28T01:00:00.000Z",
-   "end": "2026-12-28T06:00:00.000Z",
-   "allDay": false,
-   "title": "TUMBAO w/ DJ JuanLove",
-   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove ($10)",
-   "region": "East Bay",
-   "price": "$10",
-   "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
-   "notes": "TUMBAO with DJ JuanLove\n\n4-5pm ($15 includes party)\nSalsa Rueda Class with Pablo Dinámico\n\n5-10pm ($10)\nTUMBAO Dance Party with DJ JuanLove",
-   "url": null,
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
-  {
-   "id": "it3ci1t3c4cui1m4bblocbh1gc@google.com-1798423200000",
-   "start": "2026-12-28T02:00:00.000Z",
-   "end": "2026-12-28T07:00:00.000Z",
-   "allDay": false,
-   "title": "Cali's Pachanguero Salsa Sunday 2026 Sendoff",
-   "rawTitle": "[EB: 💃🏽🪘] Cali's Pachanguero Salsa Sunday 2026 Sendoff",
-   "region": "East Bay",
-   "price": null,
-   "location": "Club Cali, 2367 Telegraph Ave, Berkeley, CA",
-   "notes": "• 2026 sendoff edition of Pachanguero Salsa Sunday\n• Live: Alberto y su Grupo La Diferencia\n• DJs Mayky, Rich Era & Walt Digz — Rich Era birthday bash\n• Source: https://www.instagram.com/reel/DhRQ-w-SXLm/",
-   "url": "https://www.instagram.com/reel/DhRQ-w-SXLm/",
-   "recurring": false,
-   "tags": [
-    "social",
-    "live"
-   ]
-  },
-  {
-   "id": "mi52kckal6s7tcvmntm175d7a4@google.com-1798428600000",
-   "start": "2026-12-28T03:30:00.000Z",
-   "end": "2026-12-28T06:30:00.000Z",
-   "allDay": false,
-   "title": "Guajirón Cuban Jam @ Boom Boom Room (Free)",
-   "rawTitle": "[SF: 💃🏽🪘] Guajirón Cuban Jam @ Boom Boom Room (Free)",
-   "region": "San Francisco",
-   "price": null,
-   "location": "Boom Boom Room, 1601 Fillmore St, San Francisco, CA",
-   "notes": "• \"Come dance salsa with Guajirón\" — live Cuban jam\n• Free, RSVP: https://guajiron.com/shows/ | IG: https://www.instagram.com/guajironmusic/",
-   "url": "https://guajiron.com/shows/",
-   "recurring": false,
-   "tags": [
-    "social",
-    "live",
-    "cuban"
-   ]
-  },
   {
    "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1798693200000",
    "start": "2026-12-31T05:00:00.000Z",
@@ -159,6 +105,23 @@
    "location": "La Furia Chalaca, 310 Broadway, Oakland, CA 94607",
    "notes": "**Ends 1a**\n\n• DESATA’O — welcome 2027 with a blast! Salsa, Timba, Bachata, Reparto with Pablo Dinámico + Dimelo DJ (@dimelo.dj)\n• $10 entry, 9pm–1am\n• Delicious bar food & special drinks\n• Promoted by @latinbayashe 🇨🇺 @pablo_dinamico\n\nSource: https://www.instagram.com/reel/DglM3fxMBHo/ (@latinbayashe)",
    "url": "https://www.instagram.com/reel/DglM3fxMBHo/",
+   "recurring": false,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "9avmlgkl5cvd5ino1r3joesntg@google.com-1799024400000",
+   "start": "2027-01-04T01:00:00.000Z",
+   "end": "2027-01-04T06:00:00.000Z",
+   "allDay": false,
+   "title": "TUMBAO w/ DJ JuanLove",
+   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
+   "notes": "• TUMBAO with DJ JuanLove & Pablo Dinámico — Cuban salsa/timba + two reparto sets\n• 4pm dance class with Pablo Dinámico\n• 5-10pm timba & reparto dance party\n• Source: https://www.instagram.com/reel/DhdmVt0Pazz/ (@djjuanloveoakland / @tumbao_musica_cubana)",
+   "url": "https://www.instagram.com/reel/DhdmVt0Pazz/",
    "recurring": false,
    "tags": [
     "social"
@@ -422,6 +385,23 @@
    "tags": [
     "social",
     "live"
+   ]
+  },
+  {
+   "id": "tlejg6gcoh6i18vbjduosu4lsg@google.com-1800838800000",
+   "start": "2027-01-25T01:00:00.000Z",
+   "end": "2027-01-25T06:00:00.000Z",
+   "allDay": false,
+   "title": "TUMBAO w/ DJ JuanLove",
+   "rawTitle": "[EB: 💃🏽] TUMBAO w/ DJ JuanLove ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "Mad Oak Bar ‘N’ Yard, 135 12th St, Oakland, CA 94607, USA",
+   "notes": "• TUMBAO with DJ JuanLove & Pablo Dinámico — Cuban salsa/timba + two reparto sets\n• 4pm dance class with Pablo Dinámico\n• 5-10pm timba & reparto dance party\n• Source: https://www.instagram.com/reel/DhdmVt0Pazz/ (@djjuanloveoakland / @tumbao_musica_cubana)",
+   "url": "https://www.instagram.com/reel/DhdmVt0Pazz/",
+   "recurring": false,
+   "tags": [
+    "social"
    ]
   },
   {
