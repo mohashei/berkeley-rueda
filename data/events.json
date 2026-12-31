@@ -1,28 +1,11 @@
 {
- "generated": "2026-12-30T23:25:20.376Z",
+ "generated": "2026-12-31T20:33:13.669Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
  "count": 57,
  "events": [
-  {
-   "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1798693200000",
-   "start": "2026-12-31T05:00:00.000Z",
-   "end": "2026-12-31T08:00:00.000Z",
-   "allDay": false,
-   "title": "El Timbon",
-   "rawTitle": "[SF: 💃🏽] El Timbon ($10)",
-   "region": "San Francisco",
-   "price": "$10",
-   "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
-   "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
-   "url": "https://www.instagram.com/waltdigz/",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "qit9eep5ubnkccgkcio3slu91s_R20250131T040000@google.com-1798776000000",
    "start": "2027-01-01T04:00:00.000Z",
@@ -98,13 +81,13 @@
    "start": "2027-01-03T05:00:00.000Z",
    "end": "2027-01-03T08:00:00.000Z",
    "allDay": false,
-   "title": "DESATA’O",
-   "rawTitle": "[EB: 💃🏽] DESATA’O ($10)",
+   "title": "DESATA’O White Party",
+   "rawTitle": "[EB: 💃🏽] DESATA’O White Party ($10)",
    "region": "East Bay",
    "price": "$10",
    "location": "La Furia Chalaca, 310 Broadway, Oakland, CA 94607",
-   "notes": "**Ends 1a**\n\n• DESATA’O — welcome 2027 with a blast! Salsa, Timba, Bachata, Reparto with Pablo Dinámico + Dimelo DJ (@dimelo.dj)\n• $10 entry, 9pm–1am\n• Delicious bar food & special drinks\n• Promoted by @latinbayashe 🇨🇺 @pablo_dinamico\n\nSource: https://www.instagram.com/reel/DglM3fxMBHo/ (@latinbayashe)",
-   "url": "https://www.instagram.com/reel/DglM3fxMBHo/",
+   "notes": "**Ends 1a**\n\n• DESATA’O White Party — first timba cubana white party, wear white; salsa, timba, bachata, reparto with Pablo Dinámico + Dimelo DJ\n• $10 entry, 9pm–1am, 21+; raffle + free coquito shot at entry\n• Promoted by @latinbayashe @pablo_dinamico\n\nSource: https://www.instagram.com/reel/Dhlscuryqyu/ (@latinbayashe)",
+   "url": "https://www.instagram.com/reel/Dhlscuryqyu/",
    "recurring": false,
    "tags": [
     "social"
@@ -991,6 +974,23 @@
    "tags": [
     "social",
     "live"
+   ]
+  },
+  {
+   "id": "3t4b8jjt4ka5lcisbgmqaso5c5@google.com-1804741200000",
+   "start": "2027-03-11T05:00:00.000Z",
+   "end": "2027-03-11T08:00:00.000Z",
+   "allDay": false,
+   "title": "El Timbon",
+   "rawTitle": "[SF: 💃🏽] El Timbon ($10)",
+   "region": "San Francisco",
+   "price": "$10",
+   "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
+   "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
+   "url": "https://www.instagram.com/waltdigz/",
+   "recurring": true,
+   "tags": [
+    "social"
    ]
   }
  ]
