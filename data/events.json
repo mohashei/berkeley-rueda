@@ -1,63 +1,11 @@
 {
- "generated": "2026-12-31T20:33:13.669Z",
+ "generated": "2027-01-01T20:52:30.656Z",
  "timezone": "America/Los_Angeles",
  "windowDays": 70,
  "source": "una bulla",
  "sourceUrl": "https://www.unabulla.com/sf",
- "count": 57,
+ "count": 56,
  "events": [
-  {
-   "id": "qit9eep5ubnkccgkcio3slu91s_R20250131T040000@google.com-1798776000000",
-   "start": "2027-01-01T04:00:00.000Z",
-   "end": "2027-01-01T06:00:00.000Z",
-   "allDay": false,
-   "title": "Salsa at Comal (Free)",
-   "rawTitle": "[EB: 💃🏽] Salsa at Comal (Free)",
-   "region": "East Bay",
-   "price": null,
-   "location": "Comal Berkeley (2020 Shattuck Ave., Berkeley, CA 94704)",
-   "notes": "With DJ José Ruíz on Vinyl! https://www.facebook.com/MundoMuzik/\nNot Cuban/Timba per se, but you'll typically find a few Casiner@s here. \n\nSalsa/Merengue/Bachata party every Thursday in the backyard of Comal. It is outdoor with headlamps when cold.",
-   "url": "https://www.facebook.com/MundoMuzik/",
-   "recurring": true,
-   "tags": [
-    "social"
-   ]
-  },
-  {
-   "id": "ebpjl6505b043c3bba951jet9o@google.com-1798779600000",
-   "start": "2027-01-01T05:00:00.000Z",
-   "end": "2027-01-01T08:00:00.000Z",
-   "allDay": false,
-   "title": "New Year's Eve with Son Chévere @ El Barrio (Free)",
-   "rawTitle": "[Sonoma: 💃🏽🪘] New Year's Eve with Son Chévere @ El Barrio (Free)",
-   "region": "Sonoma",
-   "price": null,
-   "location": "El Barrio Mezcal Lounge, 16230 Main St, Guerneville, CA 95446",
-   "notes": "**Ends 1a**\n\n• Live Cuban music with Son Chévere — lots of dancing to ring in 2027\n• Thu Dec 31, 9pm–1am at El Barrio Mezcal Lounge, Guerneville\n• Free entry, 21+\n\nSource: https://www.instagram.com/reel/Dgx213hpoFv/ (@soncheveresf)",
-   "url": "https://www.instagram.com/reel/Dgx213hpoFv/",
-   "recurring": false,
-   "tags": [
-    "social",
-    "live"
-   ]
-  },
-  {
-   "id": "j3ov720li1q5r6njiohol20jq8@google.com-1798781400000",
-   "start": "2027-01-01T05:30:00.000Z",
-   "end": "2027-01-01T08:00:00.000Z",
-   "allDay": false,
-   "title": "New Year's Eve at Cubita",
-   "rawTitle": "[SF: 💃🏽] New Year's Eve at Cubita ($153)",
-   "region": "San Francisco",
-   "price": "$153",
-   "location": "Cubita, 2516 Mission St, San Francisco, CA 94110",
-   "notes": "**Ends 1a**\n• All-inclusive New Year's Eve rooftop party — free-flowing cocktails, signature Cuban bites, 21+\n• DJ Walt Digz (@waltdigz) spinning, dancing under the stars with a rooftop midnight countdown\n• General admission $153 — tickets via link in @cubitasf bio / cubitasf.com\nSource: https://www.instagram.com/p/DhTCPCDoGUf/ (@cuba.caribe / @cubitasf)",
-   "url": "https://www.instagram.com/p/DhTCPCDoGUf/",
-   "recurring": false,
-   "tags": [
-    "social"
-   ]
-  },
   {
    "id": "b3qdujbs1sqt8pfgc75jpqa9u8@google.com-1798948800000",
    "start": "2027-01-03T04:00:00.000Z",
@@ -988,6 +936,40 @@
    "location": "Upcider, 1160 Polk St 2nd floor, San Francisco, CA 94109, USA",
    "notes": "** Ends 1a\n⭐️⭐️𝐄𝐋 𝐓𝐈𝐌𝐁𝐎𝐍⭐️⭐️\n\n🇨🇺 Salsa | Timba | Reparto 🇨🇺\n\n⏰7:30pm:\n• Learn to dance salsa (rueda de casino) w/ Rick\n• All levels welcomed.\n• No partner required.\n\n⏰9pm:\nDance party with DJ @waltdigz (https://www.instagram.com/waltdigz/) 🕺🏽🪩💃🏽\n\n🍔 Kitchen closes at 10:30pm\n\n📍Upcider\n1160 Polk St SF\n7:30pm - 1am\n\nTimba beats hosted by DJ WaltDigz, see recent post at https://www.instagram.com/anejoprod/ for details.",
    "url": "https://www.instagram.com/waltdigz/",
+   "recurring": true,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "qit9eep5ubnkccgkcio3slu91s_R20250131T040000@google.com-1804824000000",
+   "start": "2027-03-12T04:00:00.000Z",
+   "end": "2027-03-12T06:00:00.000Z",
+   "allDay": false,
+   "title": "Salsa at Comal (Free)",
+   "rawTitle": "[EB: 💃🏽] Salsa at Comal (Free)",
+   "region": "East Bay",
+   "price": null,
+   "location": "Comal Berkeley (2020 Shattuck Ave., Berkeley, CA 94704)",
+   "notes": "With DJ José Ruíz on Vinyl! https://www.facebook.com/MundoMuzik/\nNot Cuban/Timba per se, but you'll typically find a few Casiner@s here. \n\nSalsa/Merengue/Bachata party every Thursday in the backyard of Comal. It is outdoor with headlamps when cold.",
+   "url": "https://www.facebook.com/MundoMuzik/",
+   "recurring": true,
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "9v2g8e3qe5ja6h0apo6tnvbdv2_R20250117T060000@google.com-1804831200000",
+   "start": "2027-03-12T06:00:00.000Z",
+   "end": "2027-03-12T08:00:00.000Z",
+   "allDay": false,
+   "title": "AHÍ NAMA",
+   "rawTitle": "[EB: 💃🏽] AHÍ NAMA ($10)",
+   "region": "East Bay",
+   "price": "$10",
+   "location": "Zanzi Oakland, 19 Grand Ave, Oakland, CA 94612, USA",
+   "notes": "**Ends 1a**\n8p beginner rueda class\n9p intermediate\n10-1 social dancing\nhttps://linktr.ee/AHINAMAOakland",
+   "url": "https://linktr.ee/AHINAMAOakland",
    "recurring": true,
    "tags": [
     "social"
